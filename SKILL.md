@@ -92,3 +92,10 @@ graceful message) while a download is pending.
 - Auto-downloading on first launch; users on metered data uninstall.
 - No checksum: a corrupted 2.6 GB file fails at load, not at download.
 - Claiming NPU acceleration from a spec sheet instead of a measurement.
+
+## Platform compatibility
+
+macOS, Windows, and Linux. The bundled script is Python 3 standard
+library only - no pip installs. On Windows use `python` or `py -3`
+instead of `python3`, and quote paths with spaces. Git for Windows
+provides the `git` command the scanner needs.
