@@ -107,3 +107,17 @@ script under `scripts/`, and a smoke test under `tests/` you can run
 before first use (`python3 tests/test_smoke.py`). No code is downloaded
 from outside the package. If a bundled file is missing, stop and report
 the incomplete package instead of fetching a substitute.
+
+## Agent and device compatibility
+
+- **Agents:** plain Markdown instructions + Python scripts, so any agent
+  that can read files and run shell commands can use this skill (Muse,
+  Muse Code, Gemini CLI, Antigravity, Codex-style agents, or a human in
+  a terminal). No vendor-specific tool calls are required.
+- **Devices/OS:** Windows, macOS, Linux. Python 3.9+, standard library
+  only, no pip installs, no admin rights. Windows: `py -3` or `python`;
+  macOS/Linux: `python3`.
+- **Ease of use:** run `python3 tests/test_smoke.py` first to confirm the
+  package works on your machine, then follow the workflow top to bottom.
+  Scripts print plain-language results and use exit codes (0 = ok) so
+  agents can branch on them.
