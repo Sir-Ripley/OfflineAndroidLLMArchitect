@@ -121,3 +121,7 @@ the incomplete package instead of fetching a substitute.
   package works on your machine, then follow the workflow top to bottom.
   Scripts print plain-language results and use exit codes (0 = ok) so
   agents can branch on them.
+
+## Best practices
+
+Ship the smallest tier that passes your eval; measure tokens/sec and thermal throttling on the lowest-RAM device you support; keep a cloud fallback honest and optional.
